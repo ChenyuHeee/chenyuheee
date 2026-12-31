@@ -15,11 +15,9 @@
 
 ### About
 
-I'm a computer science undergraduate in the Turing Class at **Zhejiang University** (Class of 2029).
+Second-year CS undergraduate, Turing Class, Zhejiang University.
 
-I work on **LLM serving and post-training**. I'm especially interested in how to manage model weights and KV caches for long-context inference.
-
-[Blog](https://hechenyu.xin/blog/) · [Google Scholar](https://scholar.google.com/citations?user=QArnJQgAAAAJ)
+I work on **model inference** and **post-training**.
 
 ### Open source
 
@@ -45,17 +43,9 @@ Merged in [#662](https://github.com/FlashML-org/FreeToken/pull/662) &nbsp;·&nbs
 
 </td></tr>
 </table>
+---
 
-### Papers
-
-- **ICLR 2027** (accepted) · [Humanize MLE Agents: Multi-Agent Session Alternation Beyond Single-Agent Limits](https://openreview.net/forum?id=7cXKYYPmCt)
-- **ACM TURC 2026** · [R/W Cache: Read/Write-Aware KV-Cache Tiering for LLM Serving with CXL Memory](https://doi.org/10.1145/3833142.3833181)
-- **Preprint** · [Token Economics for LLM Agents: A Dual-View Study from Computing and Economics](https://arxiv.org/abs/2605.09104)
-
-### Selected awards
-
-- **Grand Prize (特等奖)** · Undergraduate Scientific Research Division, 2nd National “AI + Energy” Science and Technology Innovation Competition for University Students (ENGIPOWER Cup), 2026
-- **ByteDance Excellent Poster Award** · Turing Student Forum, ACM TURC 2026, for *R/W Cache*
+Most other repositories here are tools I wrote for my own use.
 
 <div align="center">
 
